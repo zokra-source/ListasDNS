@@ -1,5 +1,7 @@
-# Lista personal de las p√°ginas que voy checando y veo que es preciso bloquear
-#
+# ==================================================================================
+# Lista personal de las p·ginas que voy checando y veo que es preciso bloquear
+# ==================================================================================
+
 # COMUNES
 ||bstream.hzmklvdieo.com^
 ||grs.dbankcloud^
@@ -7,7 +9,6 @@
 ||caliente.mx^
 #||android.clients.google.com^
 ||captchaverifier.top^
-||googleadservices.com^
 ||cinepornogratis.com^
 ||www.googletagmanager.com^
 ||secure.quantserver.com^
@@ -17,7 +18,8 @@
 ||doubleplay-conf-yql.media.yahoo.com^
 ||bbva.mx.accesodigital.bbva.mx.portal369.xyz^
 ||video-akpcw-cdn-spotify-com.akamaized.net^
-||ads.gadsme.com^
+||sf16-vod-license-multi.byteplusvod.com^
+||a996.v.akamai.net^
 #||scontent.xx.fbcdn.net^
 ||jdcloud.com^
 ||wwads.cn^
@@ -25,6 +27,14 @@
 ||xgapromomanager-pa.googleapis.com^
 ||www.marca.com^
 ||www.softzone.es^
+||hardzone.es^
+
+# Ads
+||ads.gadsme.com^
+||googleadservices.com^
+||ads.tiktok.com^
+||ad.doubleclick.net^
+||adservice.google.com^
 
 # DNS
 ||use-application-dns.net^$nxdomain
@@ -50,7 +60,7 @@
 #||defraggler.piriform.com^
 #||ccleaner.piriform.com^
 
-# Relacionado con Activaci√≥n de Adobe
+# Relacionado con ActivaciÛn de Adobe
 #
 #||lmlicenses.wip4.adobe.com^
 #||lm.licenses.adobe.com^
@@ -82,3 +92,6 @@
 # Xiaomi
 ||cdn.awsusor1.fds.api.mi-img.com^
 ||us-idm.api.io.mi.com^
+
+# Juegos
+||konami.net^
