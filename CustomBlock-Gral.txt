@@ -70,7 +70,7 @@
 #||activate.adobe.com^
 #||genuine.adobe.com^
 ||prod.adobegenuine.com^
-/^((activate|lmlicenses|ereg)\.wip[0-9]|(pr)?activate(\-(dal|sea|sjc0))?|ereg|genuine|nalr\.services|hlrcv\.stage|wwis-dubc1-vip60|(lm\.|uds\.|lm-prd-dal\.|)license(s)?)\.adobe\.com$/
+/^((activate|lmlicenses|ereg)\.wip[0-9]|(pr)?activate(\-(dal|sea|sjc0))?|ereg|genuine|nalr\.services|hlrcv\.stage|wwis-dubc1-vip60|(lm\.|uds\.|lm-prd-dal\.)license(s)?)\.adobe\.com$/
 
 # Facebook
 ||adp.facebook.com^
