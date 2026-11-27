@@ -1,5 +1,5 @@
 # Garena
-/garena(now|)\.com/
+/^garena(now)?\.com$/
 ||ggbluefox.com^
 
 # FreeFire

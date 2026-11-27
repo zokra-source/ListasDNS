@@ -1,10 +1,12 @@
 windowsupdate.microsoft.com
 update.microsoft.com
+download.microsoft.com
+/^((windows)?update|download)\.microsoft\.com$/
+
 windowsupdate.com
 download.windowsupdate.com
-download.microsoft.com
-test.stats.update.microsoft.com
+#test.stats.update.microsoft.com
 ntservicepack.microsoft.com
 fe3cr.delivery.mp.microsoft.com
-fe2cr.update.microsoft.com
+#fe2cr.update.microsoft.com
 tlu.dl.delivery.mp.microsoft.com

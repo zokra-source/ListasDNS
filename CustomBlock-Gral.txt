@@ -25,8 +25,8 @@
 ||wwads.cn^
 #||clients3.google.com^
 ||xgapromomanager-pa.googleapis.com^
-||www.marca.com^
-||www.softzone.es^
+||marca.com^
+||softzone.es^
 ||hardzone.es^
 
 # Ads
@@ -48,11 +48,11 @@
 ||keystone.mwbsys.com^
 
 # Internet Download Manager (IDM)
-/(www\.|)internetdownloadmanager\.com/
+/^(www\.)?internetdownloadmanager\.com$/
 
 # Relacionado con Piriform (Recuva, CCleaner, etc)
 #
-/(license|speccy|recuva|defraggler|ccleaner)\.piriform\.com/
+/^(license|speccy|recuva|defraggler|ccleaner)\.piriform\.com$/
 #||license.piriform.com^
 ||license-api.ccleaner.com^
 #||speccy.piriform.com^
@@ -70,7 +70,7 @@
 #||activate.adobe.com^
 #||genuine.adobe.com^
 ||prod.adobegenuine.com^
-/((activate|lmlicenses|ereg)\.wip[0-9]|(pr|)activate(\-(dal|sea|sjc0)|)|ereg|genuine|nalr\.services|hlrcv\.stage|wwis-dubc1-vip60|(lm\.|uds\.|lm-prd-dal\.|)license(s|))\.adobe\.com/
+/^((activate|lmlicenses|ereg)\.wip[0-9]|(pr)?activate(\-(dal|sea|sjc0))?|ereg|genuine|nalr\.services|hlrcv\.stage|wwis-dubc1-vip60|(lm\.|uds\.|lm-prd-dal\.|)license(s)?)\.adobe\.com$/
 
 # Facebook
 ||adp.facebook.com^

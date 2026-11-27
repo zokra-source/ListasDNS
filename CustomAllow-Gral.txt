@@ -1,112 +1,116 @@
-###################################################################
+# =======================================================================
 # Sitios permitidos
-###################################################################
-@@||www.muycomputer.com^
-@@||social*.toonblast.net^
-@@||*gvt*.com^
-#@@||firebase-settings.crashlytics.com^
-#@@||ecsv2.roblox.com^
+# =======================================================================
+
+# COMUNES
+@@||www.muycomputer.com^$important
+#@@||social*.toonblast.net^$important
+@@||redirector.gvt1*.com^$important
 
 # Netflix
-@@||api-global.us-east-1.origin.prodaa.netflix.com^
-@@||logs.netflix.com^
-@@||ichnaea.netflix.com^
-@@||ichnaea-web.netflix.com^
-@@||customerevents.netflix.com^
+@@||api-global.us-east-1.origin.prodaa.netflix.com^$important
+@@||logs.netflix.com^$important
+@@||ichnaea.netflix.com^$important
+@@||ichnaea-web.netflix.com^$important
+@@||customerevents.netflix.com^$important
 
 # Extensiones
-@@||sponsor.ajay.app^
+@@||sponsor.ajay.app^$important
 
 # Relacionado con la localizaciÃ³n por GPS
-@@||voilatile-pa.googleapis.com^
-@@||location.googleapis.com^
-@@||www.googleapis.com^
-@@||play.googleapis.com^
-@@||clients4.google.com^
-@@||clients3.google.com^
-@@||time.google.com^
-@@||maps.googleapis.com^
-@@||geller-pa.googleapis.com^
-# SegÃºn la IA este no esta relacionado directamente con la ubicaciÃ³n pero la puede solicitar.
-@@||app-measurement.com^
+@@||voilatile-pa.googleapis.com^$important
+@@||location.googleapis.com^$important
+@@||www.googleapis.com^$important
+@@||play.googleapis.com^$important
+@@||clients4.google.com^$important
+@@||clients3.google.com^$important
+@@||time.google.com^$important
+@@||maps.googleapis.com^$important
+@@||geller-pa.googleapis.com^$important
+
+# Según la IA este no esta relacionado directamente con la ubicación pero la puede solicitar.
+@@||app-measurement.com^$important
 
 ## Antivirus
-@@||au.ff.avast.sec.miui.com^
+@@||au.ff.avast.sec.miui.com^$important
 # Kaspersky
-@@||geo.kaspersky.com^
+@@||geo.kaspersky.com^$important
 # Norton
-@@||ipm.avcdn.net^
-@@||avcdn.net^
-@@||avast.com^
-@@||ff.avast.com^
+@@||ipm.avcdn.net^$important
+@@||avcdn.net^$important
+@@||avast.com^$important
+@@||ff.avast.com^$important
 
 ## Redes sociales
 # Facebook
-#@@||graph.facebook.com^
-@@||mqtt-mini.facebook.com^
-#@@||connect.facebook.net^
-@@||b-graph.facebook.com^
-@@||web.facebook.com^
+#@@||graph.facebook.com^$important
+@@||mqtt-mini.facebook.com^$important
+#@@||connect.facebook.net^$important
+@@||b-graph.facebook.com^$important
+@@||web.facebook.com^$important
 # Instagram
-@@||graph.instagram.com^
+@@||graph.instagram.com^$important
 # WhatsApp
-@@||dit.whatsapp.net^
-@@||graph.whatsapp.com^
-@@||crashlogs.whatsapp.net^
-#@@||traffic-nts-ip-assoc.xy.fbcdn.net^
-@@||sonar6.xy.fbcdn.net^
+@@||dit.whatsapp.net^$important
+@@||graph.whatsapp.com^$important
+@@||crashlogs.whatsapp.net^$important
+#@@||traffic-nts-ip-assoc.xy.fbcdn.net^$important
+@@||sonar6.xy.fbcdn.net^$important
 
 ## Relacionadas con descargas de servidor de Microsoft
-@@||download.sysinternals.com^
-@@||download.windowsupdate.com^
-@@||msedge.f.tlu.dl.delivery.mp.microsoft.com^
-@@||download.visualstudio.microsoft.com^
-@@||wpc.v0cdn.net^
+@@||download.sysinternals.com^$important
+@@||download.windowsupdate.com^$important
+@@||msedge.f.tlu.dl.delivery.mp.microsoft.com^$important
+@@||download.visualstudio.microsoft.com^$important
+@@||wpc.v0cdn.net^$important
 
 ##  Relacionado con Office.
-@@||hubble.officeapps.live.com^
+@@||hubble.officeapps.live.com^$important
 
 ## Relacionada con script de fuentes de google
-@@||fonts.gstatic.com^
+@@||fonts.gstatic.com^$important
 
 ## Relacionadas con ContPAQi Nube
-@@||cdn4.mxpnl.com^
-@@||cdn.mxpnl.com^
-@@||googletagmanager.com^
-@@||az416426.vo.msecnd.net^
-@@||us-assets.i.posthog.com^
-@@||us.i.posthog.com^
+@@||cdn4.mxpnl.com^$important
+@@||cdn.mxpnl.com^$important
+@@||googletagmanager.com^$important
+@@||az416426.vo.msecnd.net^$important
+@@||us-assets.i.posthog.com^$important
+@@||us.i.posthog.com^$important
 
 # Asistente virtual ContPAQi iAdvize
-@@||halc.iadvize.com^
-@@||static.iadvize.com^
-@@||api.iadvize.com^
-@@||xmpp-ha-alb.iadvize.com^
-@@||fstatic.iadvize.com^
+@@||halc.iadvize.com^$important
+@@||static.iadvize.com^$important
+@@||api.iadvize.com^$important
+@@||xmpp-ha-alb.iadvize.com^$important
+@@||fstatic.iadvize.com^$important
 
 # Amazon Prime Video
-@@||api.us-east-1.aiv-delivery.net^
-@@||unagi-na.amazon.com^
-@@||unagi.amazon.com^
-@@||fls-na.amazon.com^
-#@@||75964b9d9eef4a0a37faa533a64bf2670ca798cd847844b4a48f1e50d033346.us-east-1.prod.service.minerva.devices.a2z.com^
-@@||*us-east-1.prod.service.minerva.devices.a2z.com^
-@@||atv-ps.primevideo.com^
+@@||api.us-east-1.aiv-delivery.net^$important
+@@||unagi-na.amazon.com^$important
+@@||unagi.amazon.com^$important
+@@||fls-na.amazon.com^$important
+#@@||75964b9d9eef4a0a37faa533a64bf2670ca798cd847844b4a48f1e50d033346.us-east-1.prod.service.minerva.devices.a2z.com^$important
+@@||us-east-1.prod.service.minerva.devices.a2z.com^$important
+@@||atv-ps.primevideo.com^$important
 
 # DriverPack solutions
-@@||dl.driverpack.io^
+@@||dl.driverpack.io^$important
 
 # Pagina smtp2go
-@@||get.smtp2go.com^
+@@||get.smtp2go.com^$important
 
 # Samsung Smart TV
-@@||lcprd1.samsungcloudsolution.net^
-@@||dpu.samsungelectronics.com^
-@@||upu.samsungelectronics.com^
+@@||lcprd1.samsungcloudsolution.net^$important
+@@||dpu.samsungelectronics.com^$important
+@@||upu.samsungelectronics.com^$important
+
+# Servicios remotos y VPN para clientes particulares
+@@||proxydb.net^$client='192.168.1.96'
+@@||zerotier.com^$client='192.168.1.96'
+@@||tailscale.com^$client=192.168.1.96|192.168.1.8
 
 ###########################################################
 # Especificos para un cliente en particular.
 ###########################################################
-@@||checkip.dyndns.org^
-@@||servidor.owicron.com^$client='192.168.1.96'
-@@||cloud.owicron.com^$client='192.168.1.96'
+@@||checkip.dyndns.org^$important
